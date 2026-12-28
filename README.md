@@ -1,4 +1,4 @@
-# interactor-curvenet
+# interactor-sketch-mesh-guest
 
 The curvenet stage as a sandboxed engine guest: sketched pen strokes become a curve network, a surfaced mesh and its sketch graph.
 
@@ -24,6 +24,10 @@ It has no build of its own. `transport-meshing-pen` builds the guest and finds t
 The port has no distance thresholds: a snap lands on a node only when the log says it did (`isAtExistingNode`) or the curve parameters are equal, and the closest point on a curve is found exactly, so a point on a stroke's end projects to t = 0 or 1. A tapped face is rebuilt from the strokes the log names for it. `tools/test_tap_replay.py` checks that.
 
     python3 tools/test_tap_replay.py ./graph_port_replay
+
+## Status
+
+The `lean` workflow builds the Lean specification. No workflow here builds the guest ELF; `transport-meshing-pen` does.
 
 ## Licence
 
